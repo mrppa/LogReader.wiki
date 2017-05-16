@@ -3,3 +3,27 @@
 LogReader is a text reader optimised for reading large log files, where you cannot use conventional text Editors ( ex - more than 1GB ) . With its background caching option, Application provides smooth reading functionality.
 
 
+## How to Run
+
+*Prerequisite*
+
+_JRE 1.8+_
+
+
+. Go to Releases and download the latest release
+. Unzip the download release
+. Double click Start.bat(For windows) or Start.sh(For linux) 
+
+## For Development
+
+*Prerequisite*
+
+_JDK 1.8+_
+
+_Apache Maven_
+
+. checkout the git repo 
+. to build the project with unit test, execute
+----
+mvn install
+----
